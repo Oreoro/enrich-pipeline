@@ -18,7 +18,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node bin/enrich-pipeline.mjs",
+    "start": "node init && node bin/enrich-pipeline.mjs",
     "test": "node --test"
   },
   "keywords": [
